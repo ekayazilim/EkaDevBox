@@ -28,7 +28,7 @@
 
 ### عدة إصدارات من كل لغة
 
-احتفظ بعدة إصدارات من Node.js وPython وGo وJava و.NET وRuby وBun وDeno وRust معًا. ثبّت إصدارًا لمشروع فيستخدمه الطرفية في ذلك المجلد.
+احتفظ بعدة إصدارات من Node.js وPython وGo وJava و.NET وRuby وBun وDeno وRust معًا. ثبّت إصدارًا لمشروع فتستخدمه الطرفية في ذلك المجلد.
 
 ![EkaDevBox - عدة إصدارات من كل لغة](images/languages.jpg)
 
