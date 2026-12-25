@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account and payment / Hesap ve ödeme
+    url: https://ekadevbox.ekasunucu.net.tr/en/contact
+    about: Licence, invoice and payment questions / Lisans, fatura ve ödeme soruları
+  - name: Documentation / Dokümanlar
+    url: https://ekadevbox.ekasunucu.net.tr/en/docs
+    about: Setup guides and troubleshooting / Kurulum ve sorun giderme

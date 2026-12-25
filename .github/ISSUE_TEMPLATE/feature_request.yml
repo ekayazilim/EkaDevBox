@@ -1,0 +1,14 @@
+name: Feature request / Özellik önerisi
+description: Suggest an improvement / Bir iyileştirme önerin
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do? / Ne yapmak istiyorsunuz?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How should it work? / Nasıl çalışmalı?

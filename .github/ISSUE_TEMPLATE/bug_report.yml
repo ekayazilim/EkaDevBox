@@ -1,0 +1,39 @@
+name: Bug report / Hata bildirimi
+description: Something does not work / Bir şey çalışmıyor
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not post licence keys, passwords or customer data. / Lisans anahtarı, parola veya müşteri verisi yazmayın.
+  - type: input
+    id: version
+    attributes:
+      label: EkaDevBox version / Sürüm
+      placeholder: 1.12.1
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Windows sürümü
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do? / Ne yaptınız?
+      placeholder: "1. ...\n2. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect? / Ne oldu, ne bekliyordunuz?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log lines or screenshot / Günlük satırları veya ekran görüntüsü
