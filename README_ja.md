@@ -8,6 +8,8 @@ EkaDevBox は、Web プロジェクトに必要なものを Windows 10 と 11 �
 
 **[Web サイト](https://ekadevbox.ekasunucu.net.tr/en) | [ダウンロード](https://ekadevbox.ekasunucu.net.tr/en/download) | [ドキュメント](https://ekadevbox.ekasunucu.net.tr/en/docs) | [リリースノート](https://ekadevbox.ekasunucu.net.tr/en/changelog) | [システム状況](https://ekadevbox.ekasunucu.net.tr/en/status)**
 
+EkaDevBox は、ホスティング、サーバー、ソフトウェアを提供するトルコの企業 [Eka Sunucu](https://www.ekasunucu.com/en) が開発しています。
+
 ![EkaDevBox: Windows 向けローカル Web 開発環境](images/overview.jpg)
 
 ## 機能

@@ -8,6 +8,8 @@ EkaDevBox, bir web projesinin ihtiyaç duyduğu her şeyi Windows 10 ve 11'e kur
 
 **[Web sitesi](https://ekadevbox.ekasunucu.net.tr) | [İndir](https://ekadevbox.ekasunucu.net.tr/download) | [Dokümanlar](https://ekadevbox.ekasunucu.net.tr/docs) | [Sürüm notları](https://ekadevbox.ekasunucu.net.tr/changelog) | [Sistem durumu](https://ekadevbox.ekasunucu.net.tr/status)**
 
+EkaDevBox, hosting, sunucu ve yazılım hizmetleri veren [Eka Sunucu](https://www.ekasunucu.com/) tarafından geliştirildi.
+
 ![EkaDevBox: Windows için yerel web geliştirme ortamı](images/overview.jpg)
 
 ## Özellikler

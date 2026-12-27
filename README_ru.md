@@ -8,6 +8,8 @@ EkaDevBox устанавливает и запускает в Windows 10 и 11 �
 
 **[Сайт](https://ekadevbox.ekasunucu.net.tr/en) | [Скачать](https://ekadevbox.ekasunucu.net.tr/en/download) | [Документация](https://ekadevbox.ekasunucu.net.tr/en/docs) | [История версий](https://ekadevbox.ekasunucu.net.tr/en/changelog) | [Состояние системы](https://ekadevbox.ekasunucu.net.tr/en/status)**
 
+EkaDevBox разрабатывает [Eka Sunucu](https://www.ekasunucu.com/en), турецкая компания, которая занимается хостингом, серверами и программным обеспечением.
+
 ![EkaDevBox: Локальная среда веб-разработки для Windows](images/overview.jpg)
 
 ## Возможности

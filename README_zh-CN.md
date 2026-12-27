@@ -8,6 +8,8 @@ EkaDevBox 可在 Windows 10 和 11 上安装并运行 Web 项目所需的一切�
 
 **[官网](https://ekadevbox.ekasunucu.net.tr/en) | [下载](https://ekadevbox.ekasunucu.net.tr/en/download) | [文档](https://ekadevbox.ekasunucu.net.tr/en/docs) | [更新日志](https://ekadevbox.ekasunucu.net.tr/en/changelog) | [系统状态](https://ekadevbox.ekasunucu.net.tr/en/status)**
 
+EkaDevBox 由土耳其的主机、服务器和软件公司 [Eka Sunucu](https://www.ekasunucu.com/en) 开发。
+
 ![EkaDevBox: Windows 本地 Web 开发环境](images/overview.jpg)
 
 ## 功能

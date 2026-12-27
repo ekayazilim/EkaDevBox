@@ -10,6 +10,8 @@
 
 **[الموقع](https://ekadevbox.ekasunucu.net.tr/en) | [تنزيل](https://ekadevbox.ekasunucu.net.tr/en/download) | [الوثائق](https://ekadevbox.ekasunucu.net.tr/en/docs) | [ملاحظات الإصدار](https://ekadevbox.ekasunucu.net.tr/en/changelog) | [حالة النظام](https://ekadevbox.ekasunucu.net.tr/en/status)**
 
+تطوّر EkaDevBox شركة [Eka Sunucu](https://www.ekasunucu.com/en) التركية المتخصصة في الاستضافة والخوادم والبرمجيات.
+
 ![EkaDevBox: بيئة تطوير ويب محلية لنظام Windows](images/overview.jpg)
 
 ## الميزات

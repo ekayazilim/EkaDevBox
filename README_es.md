@@ -8,6 +8,8 @@ EkaDevBox instala y ejecuta en Windows 10 y 11 todo lo que necesita un proyecto 
 
 **[Sitio web](https://ekadevbox.ekasunucu.net.tr/en) | [Descargar](https://ekadevbox.ekasunucu.net.tr/en/download) | [Documentación](https://ekadevbox.ekasunucu.net.tr/en/docs) | [Notas de versión](https://ekadevbox.ekasunucu.net.tr/en/changelog) | [Estado del sistema](https://ekadevbox.ekasunucu.net.tr/en/status)**
 
+EkaDevBox está desarrollado por [Eka Sunucu](https://www.ekasunucu.com/en), una empresa turca de hosting, servidores y software.
+
 ![EkaDevBox: Entorno de desarrollo web local para Windows](images/overview.jpg)
 
 ## Funciones
